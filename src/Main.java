@@ -5,8 +5,12 @@ public class Main {
         System.out.println("User Registration");
         Scanner sc=new Scanner(System.in);
         ValidFirstName Name =new ValidFirstName();
+        ValidLastName LName=new ValidLastName();
         System.out.println("Enter the first Name: ");
         String firstName=sc.nextLine();
         Name.checkName(firstName);
+        System.out.println("Enter the Last Name: ");
+        String LastName =sc.nextLine();
+        LName.checkName(LastName);
     }
 }
