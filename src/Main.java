@@ -7,6 +7,7 @@ public class Main {
         ValidFirstName Name =new ValidFirstName();
         ValidLastName LName=new ValidLastName();
         ValidEmail Email=new ValidEmail();
+        ValidPhoneNumber Phone=new ValidPhoneNumber();
         System.out.println("Enter the first Name: ");
         String firstName=sc.nextLine();
         Name.checkName(firstName);
@@ -16,6 +17,8 @@ public class Main {
         System.out.println("Enter Email: ");
         String emailID= sc.nextLine();
         Email.checkEmail(emailID);
-
+        System.out.println("Enter Phone Number: ");
+        String phoneNum= sc.nextLine();
+        Phone.checkPhoneNumber(phoneNum);
     }
 }
