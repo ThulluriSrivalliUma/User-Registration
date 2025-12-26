@@ -13,6 +13,11 @@ public class ValidPassword {
             System.out.println("Password does not contain at least one Numeric value. ");
             isValid=false;
         }
+        int count = password.replaceAll("[^!@#$%^&*()\\-+=<>?]","").length();
+        if (count!=1) {
+            System.out.println("Password should only contain one special character.");
+            isValid=false;
+        }
         if(isValid){
             System.out.println("Valid Password");
         }
