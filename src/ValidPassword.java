@@ -9,6 +9,10 @@ public class ValidPassword {
             System.out.println("Password does not contain at least one Upper case. ");
             isValid=false;
         }
+        if (!password.matches(".*[0-9].*")) {
+            System.out.println("Password does not contain at least one Numeric value. ");
+            isValid=false;
+        }
         if(isValid){
             System.out.println("Valid Password");
         }
