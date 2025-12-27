@@ -1,7 +1,11 @@
 public class ValidPassword {
-    public void checkPassword(String password) {
+    public boolean checkPassword(String password) {
+        if (password==null) {
+            System.out.println("Password cannot be null.");
+            return false;
+        }
         boolean isValid=true;
-        if (password==null || password.length()<8) {
+        if (password.length()<8) {
             System.out.println("Password length in less than 8.");
             isValid=false;
         }
@@ -19,11 +23,8 @@ public class ValidPassword {
             isValid=false;
         }
         if(isValid){
-            System.out.println("Valid Password");
+            return true;
         }
-        else {
-            System.out.println("Invalid Pasword");
-        }
-        return;
+        return false;
     }
 }
