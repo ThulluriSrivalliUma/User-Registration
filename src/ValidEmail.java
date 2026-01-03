@@ -6,4 +6,9 @@ public class ValidEmail {
         }
         return email.matches(pattern);
     }
+    public void validate(String email) throws InvalidEmailException{
+        if (email==null || !email.matches(pattern)){
+            throw new InvalidEmailException("Invalid Email: "+email);
+        }
+    }
 }

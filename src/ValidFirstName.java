@@ -6,4 +6,9 @@ public class ValidFirstName {
         }
         return firstName.matches(pattern);
     }
+    public void validate(String firstName) throws InvalidFirstNameException{
+        if (firstName==null || !firstName.matches(pattern)){
+            throw new InvalidFirstNameException("Invalid First Name: "+firstName);
+        }
+    }
 }

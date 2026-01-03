@@ -6,4 +6,9 @@ public class ValidPhoneNumber {
         }
         return phonenum.matches(pattern);
     }
+    public void validate(String phone) throws InvalidPhoneNumberException{
+        if (phone==null || !phone.matches(pattern)){
+            throw new InvalidPhoneNumberException("Invalid Phone Number: "+phone);
+        }
+    }
 }

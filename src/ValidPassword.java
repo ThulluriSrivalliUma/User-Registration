@@ -27,4 +27,9 @@ public class ValidPassword {
         }
         return false;
     }
+    public void validate(String password) throws InvalidPasswordException{
+        if (!checkPassword(password)){
+            throw new InvalidPasswordException("Invalid Password: "+password);
+        }
+    }
 }
